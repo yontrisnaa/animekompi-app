@@ -1,7 +1,11 @@
 # AnimeKompi — Aplikasi Android untuk HP, Tablet, Android TV & STB
 
+<img src="app/src/main/res/drawable-xhdpi/app_banner.png" alt="AnimeKompi — HP & STB / Android TV" width="480">
+
 Aplikasi Android berbasis WebView untuk situs **[animekompi.my.id](https://animekompi.my.id)**.
 Satu APK yang sama bisa dipasang di HP/tablet **dan** Android TV / Set-Top Box (STB).
+
+> **Baru pertama kali memasang?** Ikuti panduan langkah demi langkah (termasuk flashdisk, ADB, dan solusi masalah) di **[INSTALL.md](INSTALL.md)**.
 
 | | |
 |---|---|
@@ -21,8 +25,11 @@ Ada di folder [`dist/`](dist):
 
 | Berkas | Keterangan |
 |---|---|
-| `dist/AnimeKompi-v1.0.0-universal.apk` | **Pakai ini.** Build release, di-sign dengan debug key agar bisa langsung di-sideload ke HP maupun TV/STB. |
+| [`dist/AnimeKompi-v1.0.0-universal.apk`](dist/AnimeKompi-v1.0.0-universal.apk) | **Pakai ini.** Build release, di-sign dengan debug key agar bisa langsung di-sideload ke HP maupun TV/STB. |
 | `dist/AnimeKompi-v1.0.0-debug.apk` | Build debug (ukuran lebih besar, Chrome inspect aktif). Untuk pengujian. |
+
+Unduh langsung:
+`https://github.com/yontrisnaa/animekompi-app/raw/main/dist/AnimeKompi-v1.0.0-universal.apk`
 
 Checksum SHA-256:
 
@@ -37,6 +44,8 @@ Checksum SHA-256:
 ---
 
 ## 2. Cara instal
+
+> Panduan lengkap langkah demi langkah (unduh, HP, flashdisk TV, ADB, Send Files to TV, Downloader, dan troubleshooting) ada di **[INSTALL.md](INSTALL.md)**. Ringkasannya:
 
 ### HP / tablet
 
