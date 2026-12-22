@@ -1,0 +1,260 @@
+/*
+ * AnimeKompi — injected TV / STB styling.
+ * Every rule is scoped under html.ak-tv, a class added by ak-tv.js only when the
+ * app runs in TV mode (Android TV, Leanback, or a non-touch STB), so phones and
+ * tablets keep the original mobile site untouched.
+ */
+
+html.ak-tv {
+  scroll-padding-top: 96px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html.ak-tv ::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+html.ak-tv body {
+  font-size: 17px;
+  overflow-x: hidden;
+}
+
+html.ak-tv .container {
+  max-width: 1600px;
+  padding-inline: 32px;
+}
+
+/* Always use the desktop chrome on TV, even on 480p/720p boxes. */
+html.ak-tv .desktop-nav {
+  display: block !important;
+}
+
+html.ak-tv .header-search {
+  display: block;
+  width: 260px;
+}
+
+html.ak-tv .mobile-search-button,
+html.ak-tv .menu-button,
+html.ak-tv .bottom-nav,
+html.ak-tv .back-to-top,
+html.ak-tv .mobile-menu,
+html.ak-tv .mobile-search-panel {
+  display: none !important;
+}
+
+html.ak-tv .masthead-inner {
+  height: 68px;
+}
+
+html.ak-tv .brand img {
+  width: 200px;
+  height: 52px;
+}
+
+html.ak-tv .icon-button {
+  width: 48px;
+  min-height: 48px;
+}
+
+html.ak-tv .icon {
+  width: 24px;
+  height: 24px;
+}
+
+html.ak-tv .search-field input {
+  height: 46px;
+  font-size: 16px;
+}
+
+html.ak-tv .nav-links > a,
+html.ak-tv .more-button {
+  font-size: 17px;
+  min-height: 50px;
+  padding: 12px 16px;
+  gap: 6px;
+}
+
+html.ak-tv .more-menu {
+  min-width: 240px;
+}
+
+html.ak-tv .more-menu a {
+  font-size: 16px;
+  padding: 14px;
+}
+
+/* Hero */
+html.ak-tv .page-layout {
+  padding-top: 28px;
+}
+
+html.ak-tv .hero {
+  height: 340px;
+  border-radius: 18px;
+}
+
+html.ak-tv .hero-content {
+  padding: 28px;
+  gap: 28px;
+}
+
+html.ak-tv .hero-title {
+  font-size: 34px;
+}
+
+html.ak-tv .hero-synopsis {
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-line-clamp: 3;
+}
+
+html.ak-tv .hero-genres,
+html.ak-tv .hero-meta {
+  font-size: 15px;
+}
+
+html.ak-tv .hero-year {
+  font-size: 14px;
+  padding: 1px 10px;
+}
+
+html.ak-tv .hero-arrow {
+  width: 52px;
+  height: 58px;
+}
+
+html.ak-tv .hero-dot {
+  min-width: 36px;
+  height: 44px;
+}
+
+/* Section headings, cards, rails */
+html.ak-tv .section-heading {
+  min-height: 50px;
+  padding: 10px 16px;
+}
+
+html.ak-tv .section-heading h1,
+html.ak-tv .section-heading h2 {
+  font-size: 19px;
+}
+
+html.ak-tv .section-heading.plain h2 {
+  font-size: 23px;
+}
+
+html.ak-tv .section-heading .more-link {
+  font-size: 13px;
+  padding: 6px 12px;
+  min-height: 36px;
+}
+
+html.ak-tv .anime-grid,
+html.ak-tv .episode-grid,
+html.ak-tv .skeleton-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+@media (min-width: 1180px) {
+  html.ak-tv .anime-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+html.ak-tv .poster-title {
+  font-size: 16px;
+  margin-top: 8px;
+}
+
+html.ak-tv .badge {
+  font-size: 12px;
+  padding: 3px 7px;
+}
+
+html.ak-tv .poster-year {
+  font-size: 13px;
+}
+
+html.ak-tv .anime-rail {
+  gap: 16px;
+}
+
+html.ak-tv .anime-rail .poster-card {
+  width: 190px;
+  flex: 0 0 190px;
+}
+
+html.ak-tv .rail-arrow {
+  width: 46px;
+  height: 56px;
+  top: 38%;
+}
+
+html.ak-tv .sidebar-heading {
+  font-size: 17px;
+}
+
+/* Buttons, pagination, misc */
+html.ak-tv .button {
+  font-size: 16px;
+  min-height: 50px;
+  padding: 10px 20px;
+  gap: 8px;
+}
+
+html.ak-tv .pagination a,
+html.ak-tv .pagination > span {
+  min-width: 48px;
+  min-height: 50px;
+  font-size: 16px;
+}
+
+html.ak-tv .empty-state h2 {
+  font-size: 22px;
+}
+
+html.ak-tv .empty-state p {
+  font-size: 16px;
+}
+
+html.ak-tv .toast {
+  font-size: 16px;
+  padding: 14px 22px;
+}
+
+/* Focus ring — driven by the remote (ak-tv.js adds .ak-focus). */
+html.ak-tv a,
+html.ak-tv button {
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+html.ak-tv :focus {
+  outline: none !important;
+}
+
+html.ak-tv .ak-focus {
+  outline: 4px solid #3ddc5a !important;
+  outline-offset: 4px !important;
+  border-radius: 10px;
+  box-shadow: 0 0 0 7px rgb(41 160 59 / 32%), 0 14px 34px rgb(0 0 0 / 55%) !important;
+}
+
+/* Scale only elements that are not absolutely positioned (arrows keep their translate). */
+html.ak-tv a.ak-focus:not(.hero-arrow):not(.rail-arrow):not(.skip-link),
+html.ak-tv button.ak-focus:not(.hero-arrow):not(.rail-arrow) {
+  transform: scale(1.04);
+}
+
+html.ak-tv .hero-arrow.ak-focus,
+html.ak-tv .rail-arrow.ak-focus {
+  background: rgb(0 0 0 / 80%);
+  outline-offset: 2px !important;
+}
+
+html.ak-tv .hero:hover .hero-arrow,
+html.ak-tv .hero:focus-within .hero-arrow {
+  opacity: 1;
+}

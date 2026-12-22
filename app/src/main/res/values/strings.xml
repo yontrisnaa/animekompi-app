@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AnimeKompi</string>
+    <string name="splash_tagline">Nonton &amp; Download Anime Subtitle Indonesia</string>
+
+    <string name="error_title">Tidak dapat terhubung</string>
+    <string name="error_message">Periksa koneksi internet kamu, lalu coba lagi.</string>
+    <string name="error_retry">Coba Lagi</string>
+    <string name="error_open_browser">Buka di Browser</string>
+
+    <string name="tv_cursor_on">Mode kursor aktif — geser dengan D-pad, tekan OK untuk klik, BACK untuk keluar.</string>
+    <string name="tv_cursor_off">Mode kursor nonaktif.</string>
+    <string name="tv_cursor_hint">Tips: tekan MENU atau tahan OK untuk mengaktifkan kursor.</string>
+    <string name="exit_hint">Tekan BACK sekali lagi untuk keluar.</string>
+    <string name="no_browser">Tidak ada aplikasi untuk membuka tautan ini.</string>
+    <string name="download_unsupported">Tautan unduhan ini tidak dapat dibuka dari aplikasi.</string>
+    <string name="chooser_title">Pilih berkas</string>
+</resources>
